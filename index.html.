@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mohd Adham | Academic Website</title>
+<meta name="description" content="Academic website of Mohd Adham, PhD Student at Jeonbuk National University, researching organic synthesis and catalysis.">
+
+<style>
+:root {
+    --navy: #183653;
+    --blue: #285b82;
+    --light: #f4f7fa;
+    --text: #303c48;
+    --muted: #697989;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    background: var(--light);
+    line-height: 1.7;
+}
+
+a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+a:hover {
+    color: #b47b35;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 34px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 5px 0;
+    color: #d6e3ed;
+}
+
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 15px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+nav a {
+    color: var(--navy);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 13px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background: #eaf0f5;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.hero {
+    background: white;
+    border-radius: 12px;
+    padding: 45px;
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    align-items: center;
+    gap: 35px;
+    box-shadow: 0 3px 15px #00000008;
+}
+
+.profile {
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    background: #e4edf4;
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 52px;
+    border: 5px solid #f1f5f8;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    color: var(--navy);
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.hero p {
+    color: var(--muted);
+    margin: 6px 0;
+}
+
+.button {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background: var(--blue);
+    color: white;
+}
+
+.section {
+    background: white;
+    padding: 30px 35px;
+    border-radius: 10px;
+    margin-top: 25px;
+    box-shadow: 0 3px 15px #00000008;
+    scroll-margin-top: 80px;
+}
+
+.section h2 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 25px;
+    border-bottom: 2px solid #e6edf2;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.research-item {
+    background: #f4f7fa;
+    padding: 18px;
+    border-left: 4px solid var(--blue);
+    border-radius: 5px;
+}
+
+.research-item h3 {
+    margin: 0 0 5px;
+    color: var(--navy);
+    font-size: 17px;
+}
+
+.research-item p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.timeline {
+    border-left: 3px solid #dce6ee;
+    padding-left: 20px;
+    margin-left: 8px;
+}
+
+.timeline-item {
+    margin-bottom: 22px;
+}
+
+.timeline-item h3 {
+    color: var(--navy);
+    margin: 0;
+}
+
+.timeline-item p {
+    margin: 3px 0;
+    color: var(--muted);
+}
+
+.publication {
+    padding: 15px 0;
+    border-bottom: 1px solid #e8edf1;
+}
+
+.publication:last-child {
+    border-bottom: none;
+}
+
+.publication h3 {
+    font-size: 16px;
+    color: var(--navy);
+    margin: 0;
+}
+
+.tag {
+    display: inline-block;
+    background: #eaf1f6;
+    color: var(--blue);
+    padding: 3px 9px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.contact-links a {
+    background: #edf3f7;
+    padding: 9px 14px;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 35px;
+    background: var(--navy);
+    color: #d6e3ed;
+    font-size: 14px;
+}
+
+footer a {
+    color: white;
+}
+
+@media(max-width: 650px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 28px 20px;
+    }
+
+    .profile {
+        margin: auto;
+    }
+
+    .research-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 24px 20px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 7px 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MOHD ADHAM</h1>
+    <p>PhD Student | Organic Synthesis & Catalysis</p>
+    <p>Jeonbuk National University, Republic of Korea</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#education">Education</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main class="container">
+
+<!-- HOME -->
+<section class="hero" id="home">
+
+    <div class="profile" aria-label="Profile initials">
+        MA
+    </div>
+
+    <div>
+        <h2>Welcome to My Academic Website</h2>
+
+        <p>
+        Hello! I am Mohd Adham, a PhD student at
+        Jeonbuk National University, Republic of Korea.
+        </p>
+
+        <p>
+        My research interests are focused on organic
+        synthesis and catalysis, with an interest in
+        developing useful synthetic methodologies
+        and exploring new chemical transformations.
+        </p>
+
+        <a href="#about" class="button">Learn More About Me</a>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+    I am currently pursuing my PhD at
+    Jeonbuk National University, South Korea.
+    My academic interests lie in the field of
+    organic chemistry, particularly organic
+    synthesis and catalysis.
+    </p>
+
+    <p>
+    I am interested in exploring new synthetic
+    approaches, understanding chemical
+    transformations, and contributing to the
+    development of efficient methods for
+    constructing valuable organic molecules.
+    </p>
+
+</section>
+
+<!-- RESEARCH -->
+<section class="section" id="research">
+
+    <h2>Research Interests</h2>
+
+    <p>
+    My research interests include the following
+    areas of organic chemistry:
+    </p>
+
+    <div class="research-grid">
+
+        <div class="research-item">
+            <h3>Organic Synthesis</h3>
+            <p>
+            Development of synthetic strategies
+            for the preparation of organic molecules.
+            </p>
+        </div>
+
+        <div class="research-item">
+            <h3>Catalysis</h3>
+            <p>
+            Investigation of catalytic approaches
+            for efficient chemical transformations.
+            </p>
+        </div>
+
+        <div class="research-item">
+            <h3>Reaction Development</h3>
+            <p>
+            Exploring new reaction methodologies
+            and synthetic transformations.
+            </p>
+        </div>
+
+        <div class="research-item">
+            <h3>Heterocyclic Chemistry</h3>
+            <p>
+            Interest in the synthesis and functionalization
+            of nitrogen-containing heterocycles.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+
+    <h2>Education</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>PhD Student</h3>
+            <p>Jeonbuk National University</p>
+            <p>Republic of Korea</p>
+            <p>Current</p>
+        </div>
+
+        <!-- Add previous degrees here -->
+
+    </div>
+
+</section>
+
+<!-- PUBLICATIONS -->
+<section class="section" id="publications">
+
+    <h2>Publications</h2>
+
+    <p>
+    My research publications and scientific contributions
+    will be listed in this section.
+    </p>
+
+    <div class="publication">
+        <h3>Research publications coming soon</h3>
+        <p>
+        Add your published articles, journal names,
+        publication years and DOI links here.
+        </p>
+        <span class="tag">Publications</span>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+
+    <h2>Contact</h2>
+
+    <p>
+    Thank you for visiting my academic website.
+    I welcome academic discussions and research collaborations.
+    </p>
+
+    <p><strong>Researcher:</strong> Mohd Adham</p>
+
+    <p><strong>Institution:</strong>
+    Jeonbuk National University, South Korea</p>
+
+    <div class="contact-links">
+
+        <!-- Replace these links with your real profiles -->
+
+        <a href="mailto:YOUR_EMAIL@example.com">
+        Email
+        </a>
+
+        <a href="https://scholar.google.com/"
+           target="_blank" rel="noopener noreferrer">
+        Google Scholar
+        </a>
+
+        <a href="https://orcid.org/"
+           target="_blank" rel="noopener noreferrer">
+        ORCID
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Mohd Adham | Academic Website</p>
+    <p>Jeonbuk National University, Republic of Korea</p>
+</footer>
+
+</body>
+</html>
